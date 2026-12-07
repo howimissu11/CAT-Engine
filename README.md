@@ -146,3 +146,5 @@ The CAT Engine integrates mathematical correctness, software engineering discipl
 ## Demonstration
 
 The full demonstration shows my individual CAT Engine project.
+
+[Watch the full individual project demonstration (4:07)](https://youtu.be/kuPptmUzMEE).
