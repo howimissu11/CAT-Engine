@@ -1,14 +1,14 @@
-# CAT Engine (Computing�CAlgebra�CTransform)
+# CAT Engine (Computing–Algebra–Transform)
 
 A Modular Command-Line Computational System with User-Centric Interface Design
-ELEC2645 �� Embedded Systems Project
+ELEC2645 — Embedded Systems Project
 
 Overview
 
 The CAT Engine is a modular command-line computational environment that integrates matrix algebra, signal transforms, and a unified terminal interface.
-Unlike traditional collection�\of-functions submissions, CAT is engineered as a coherent software system: all modules obey a shared UI contract, data flow conventions, and visual identity. This makes the platform predictable, navigable, and suitable for repeated engineering workflows.
+Unlike traditional collection‐of-functions submissions, CAT is engineered as a coherent software system: all modules obey a shared UI contract, data flow conventions, and visual identity. This makes the platform predictable, navigable, and suitable for repeated engineering workflows.
 
-The system name CAT reflects both functional scope��Computing, Algebra, Transform��and a terminal-friendly aesthetic represented through consistent ASCII-based visual elements.
+The system name CAT reflects both functional scope—Computing, Algebra, Transform—and a terminal-friendly aesthetic represented through consistent ASCII-based visual elements.
 This identity is not decorative; it is part of a broader user-experience strategy ensuring that transforms, matrices, and ASCII visualisation behave in a unified manner across the application.
 
 Core Features
@@ -20,7 +20,7 @@ Determinant and orthogonality checks
 
 CSV import/export for reproducible experiments
 
-Error�\tolerant input system (no segmentation faults, no scanf desync)
+Error‐tolerant input system (no segmentation faults, no scanf desync)
 
 Design considerations:
 
@@ -36,9 +36,9 @@ FFT with peak detection and noise estimation
 
 CSV exports:
 
-fourier_output.csv �C magnitude/phase spectrum
+fourier_output.csv – magnitude/phase spectrum
 
-peak_report.txt �C ranked peak table
+peak_report.txt – ranked peak table
 
 Real-time ASCII waveform preview (optional)
 
@@ -46,18 +46,18 @@ Laplace domain curve and plane sampling, output to .csv
 
 Typical FFT output:
 
-�� FFT Summary ��
+— FFT Summary —
 Top Peaks:
-   99.61 Hz | ������������������������������������������������
-  100.59 Hz | ������������������������������������������
-   98.63 Hz | ��������������
-  101.56 Hz | ��������
-   97.66 Hz | ��
+   99.61 Hz | ████████████████████████
+  100.59 Hz | █████████████████████
+   98.63 Hz | ███████
+  101.56 Hz | ████
+   97.66 Hz | █
 
 Dominant Frequency: 99.61 Hz
 
  /\_/\   FFT DONE!
-( ^?^ )  Frequency Saved.
+( ^ᗜ^ )  Frequency Saved.
  > ^ <
 Print ASCII waveform? (y/n):
 
@@ -68,7 +68,7 @@ Unicode detection and fallback ensure compatibility on non-UTF-8 systems
 
 All transforms produce deterministic text files for assessment reproducibility
 
-ASCII plots sized to avoid wrapping in 80�C100 column terminals
+ASCII plots sized to avoid wrapping in 80–100 column terminals
 
 System Architecture
 
@@ -84,16 +84,16 @@ The project is structured into clearly separated, maintainable modules:
     laplace_transform.c
 
 ascii_ui.c
-cat.c                �� Unified aesthetic layer
-main.c               �� Global navigation
+cat.c                ← Unified aesthetic layer
+main.c               ← Global navigation
 
 Architectural principles:
 
-UI�CLogic separation:
+UI–Logic separation:
 All computation is isolated from display logic.
 
 Deterministic navigation:
-Every submenu manages its own loop; interaction never ��falls through��.
+Every submenu manages its own loop; interaction never “falls through”.
 
 Uniform error handling using fgets + strtol.
 
@@ -125,7 +125,7 @@ Numerical results always exported for offline inspection
 
 Menu state is always recoverable, even after deep submenu operations
 
-CAT aims to function not merely as a program that ��runs��, but as a complete computational instrument.
+CAT aims to function not merely as a program that “runs”, but as a complete computational instrument.
 
 Build Instructions
 Build with make:

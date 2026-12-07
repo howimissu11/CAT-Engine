@@ -1,0 +1,11 @@
+Peak Report
+Noise estimate (median magnitude): 1.323758e-05
+
+Top 5 peaks (freq (Hz), magnitude):
+1: 99.609375 Hz, 2.261667e+02
+2: 100.585938 Hz, 1.992186e+02
+3: 98.632812 Hz, 6.136585e+01
+4: 101.562500 Hz, 3.480560e+01
+5: 97.656250 Hz, 6.654190e+00
+
+Dominant frequency: 99.609375 Hz
